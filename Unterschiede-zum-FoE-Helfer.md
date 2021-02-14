@@ -3,7 +3,7 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
     * Vorabansicht der unter Umständen möglichen Einzahlungen beim Öffnen der LG Übersicht eines Spielers
     * Snipeansicht im Kostenrechner
 * Informationen beim Besuch der Städte von Spielern
-    * Errechnete Angriffs- und Verteidigungswerte (Hipodrom wird aktuell nur 1x berechnet, daher etwas zu niedrig, wenn der Spieler das Gebäude entsprechend ausgebaut hat)
+    * Errechnete Angriffs- und Verteidigungswerte (Die Werte der Bahnen beim Hipodrom werden aktuell nur 1x berechnet, daher sind die errechneten Werte etwas zu niedrig, wenn der Spieler das Gebäude entsprechend ausgebaut hat)
     * Plünderbare Items (Sortierung nach Wichtigkeit)
 * Verhandlungsassistent in den Gildengefechten
 
