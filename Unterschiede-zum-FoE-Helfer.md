@@ -1,6 +1,6 @@
 Folgende zusätzliche Features stehen aktuelle zur Verfügung:
 * Snipehilfe
-    * Vorabansicht der unter Umständen möglichen Einzahlungen beim öffnen der LG Übersicht eines Spielers
+    * Vorabansicht der unter Umständen möglichen Einzahlungen beim Öffnen der LG Übersicht eines Spielers
     * Snipeansicht im Kostenrechner
 * Informationen beim Besuch der Städte von Spielern
     * Errechnete Angriffs- und Verteidigungswerte (Hipodrom wird aktuell nur 1x berechnet, daher etwas zu niedrig, wenn der Spieler das Gebäude entsprechend ausgebaut hat)
