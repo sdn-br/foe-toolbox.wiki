@@ -1,3 +1,15 @@
+### 1.8.0.0
+**Neu**
+- Allgemein
+    - Logo hinzugefügt
+
+**Bugfix**
+- Alarme
+    - Alarme funktionieren jetzt
+
+**FoE-Helfer**
+- Alle relevanten Änderungen und Bugfixes bis einschließlich FoE Helfer 2.5.6.2 migriert
+
 ### 1.7.1.0
 **Bugfix**
 - Menü
@@ -5,7 +17,7 @@
 
 
 ### 1.7.0.0
-**Foe-Helfer**
+**FoE-Helfer**
 - Alle relevanten Änderungen und Bugfixes bis einschließlich FoE Helfer 2.5.6.0 migriert
 
 
@@ -23,7 +35,7 @@
     - Einstellung hinzugefügt, die den Verhandlungsassistenten für die Gefechte abschaltbar macht
 	- Verhandlungsassistent für Gildengefechte und Nachbarschaftsplünderanzeige sind jetzt standardmäßig abgeschaltet
 
-**Foe-Helfer**
+**FoE-Helfer**
 - Alle relevanten Änderungen und Bugfixes bis einschließlich FoE Helfer 2.5.5.1 migriert
 
 
