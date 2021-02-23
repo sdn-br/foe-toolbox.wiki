@@ -1,3 +1,4 @@
-Welcome to the foe-toolbox wiki!
+# FoE Toolbox - Powered by FoE Helfer
+Die FoE Toolbox ist mehr oder weniger eine 1:1 Kopie des bekannten FoE Helfer mit einigen Features, die es nicht in den FoE Helfer schaffen werden bzw. dort nicht mehr vorhanden sind.
 
-Current Version: [foe-toolbox-1-7-1-0.zip](https://github.com/sdn-br/foe-toolbox/releases/download/1.7.1.0/foe_toolbox-1-7-1-0.zip)
+Die aktuelle Version ist immer unter hier zu finden: [Aktuelle Version](https://github.com/sdn-br/foe-toolbox/releases/latest)
