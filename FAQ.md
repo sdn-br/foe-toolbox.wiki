@@ -5,7 +5,7 @@ Die Liste der Unterschiede können [hier](https://github.com/sdn-br/foe-toolbox/
 Wir befinden uns hier in einer Grauzone, wie auch beim FoE Helfer. Theoretisch gibt sowohl der FoE Helfer, wie auch die FoE Toolbox, einen Vorteil gegenüber Spielern, die keine Erweiterung nutzen. FoE Helfer und FoE Toolbox beinhalten aber keine Klickautomatisierung oder sonstige aktiv eingreifenden Features. Eine Detection durch InnoGames ist theoretisch möglich. Die Regelauslegung liegt in der Hand von InnoGames, also muss die Frage mit ja, man könnte ggfs gebannt werden, beantwortet werden, wie auch beim FoE Helfer.
 
 ### Gibt es die FoE Toolbox auch im Chrome Web Store?
-Nein, aktuell steht die Erweiterung nicht offiziell im Chrome Web Store zur Verfügung. Die Erweiterung kann im Moment nur manuell per "Entwickler Modus" installiert werden. Dies bedeutet auch, dass es keine automatischen Updates gibt, sondern alles Updates manuell neu installiert werden müssen. Ob es einen offiziellen Release im Chrome Web Store geben wird, ist noch nicht klar
+Nein, aktuell steht die Erweiterung nicht offiziell im Chrome Web Store zur Verfügung. Die Erweiterung kann im Moment nur manuell per "Entwickler Modus" installiert werden. Dies bedeutet auch, dass es keine automatischen Updates gibt, sondern alle Updates manuell neu installiert werden müssen. Ob es einen offiziellen Release im Chrome Web Store geben wird, ist noch nicht klar
 
 ### Ist die FoE Toolbox auch in mehreren Sprachen verfügbar?
 Nein, aktuell wird nur die Deutsche Übersetzung angeboten und gepflegt. Bisher gibt es keine Erweiterungspläne in diese Richtung.
