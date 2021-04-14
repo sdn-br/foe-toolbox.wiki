@@ -1,3 +1,6 @@
+### In welcher Beziehung steht die FoE Toolbox zum FoE Helfer?
+Es besteht keine Beziehung zwischen den beiden. Der Quelltext des FoE Helfer ist frei unter der AGPL verfügbar. Dieser wurde und wird als Basis für die FoE Toolbox verwendet. Eine Zustimmung des FoE Helfer Teams hierzu ist nicht nötig, gibt es aber auch nicht.
+
 ### Was sind die Unterschiede zum FoE Helfer?
 Die Liste der Unterschiede können [hier](https://github.com/sdn-br/foe-toolbox/wiki/Unterschiede-zum-FoE-Helfer) eingesehen werden.
 
