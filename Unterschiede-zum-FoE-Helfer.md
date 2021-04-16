@@ -9,6 +9,8 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
 * Verhandlungsassistent in den Gildengefechten
 * Gildengefechte
     * Alarme für Provinzen wieder löschen
+* Alarme
+    * Alarme verschwinden unter Windows nicht nach einigen Sekunden im Info Center, wenn man die Option " (vorausgesetzt, die Benachrichtigungseinstellungen in Windows wurden nicht auf Nur Alarme oder Nur mit Priorität gestellt)
 * Allgemein
     * Fenster können an einer Stelle fixiert werden, damit man sie nicht versehentlich verrutscht.
 
