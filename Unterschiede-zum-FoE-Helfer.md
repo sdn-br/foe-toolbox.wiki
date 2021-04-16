@@ -7,5 +7,7 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
     * Plünderbare Items (Sortierung nach Wichtigkeit)
     * Alarme setzen nach erfolgreicher Plünderung für den nächsten Besuch
 * Verhandlungsassistent in den Gildengefechten
+* Gildengefechte
+    * Alarme für Provinzen wieder löschen
 
 Aktuell sind alle der o.g. Features abgeschaltet und müssen über die Einstellungen aktiviert werden. Ausnahme ist die Snipeansicht im Kostenrechner, die wird im Moment immer angezeigt.
