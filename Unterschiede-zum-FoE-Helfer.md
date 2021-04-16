@@ -10,4 +10,4 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
 * Gildengefechte
     * Alarme für Provinzen wieder löschen
 
-Aktuell sind alle der o.g. Features abgeschaltet und müssen über die Einstellungen aktiviert werden. Ausnahme ist die Snipeansicht im Kostenrechner, die wird im Moment immer angezeigt.
+Aktuell sind etliche der o.g. Features abgeschaltet und müssen über die Einstellungen erst einmalig aktiviert werden.
