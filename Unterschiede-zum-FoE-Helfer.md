@@ -9,5 +9,7 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
 * Verhandlungsassistent in den Gildengefechten
 * Gildengefechte
     * Alarme für Provinzen wieder löschen
+* Allgemein
+    * Fenster können an einer Stelle fixiert werden, damit man sie nicht versehentlich verrutscht.
 
 Aktuell sind etliche der o.g. Features abgeschaltet und müssen über die Einstellungen erst einmalig aktiviert werden.
