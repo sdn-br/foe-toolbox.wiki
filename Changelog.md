@@ -1,4 +1,4 @@
-##### 1.10.4.0
+### 1.10.4.0
 **Bugfix**
 - Menü
     - Vorhandene Relikte in der Gildenexpedition werden jetzt nicht mehr als zukünftige Ereignisse gezählt
