@@ -10,10 +10,10 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
 * Alarme setzen nach erfolgreicher Plünderung für den nächsten Besuch
 #### PvP Angriffe
 * Historie der Angriffe in der Nachbarschaft und in der PvP Arena
-** Art des Angriffs (Nachbarschaftsangriff oder PvP Arena)
-** Erfolg oder Misserfolg des Angriffs
-** Verwendete Angriffs- und Verteidigungsarmee inkl. der Werte der Armeen
-** Erfolg oder Misserfolg der Plünderung inkl. geplünderte Items
+  * Art des Angriffs (Nachbarschaftsangriff oder PvP Arena)
+  * Erfolg oder Misserfolg des Angriffs
+  * Verwendete Angriffs- und Verteidigungsarmee inkl. der Werte der Armeen
+  * Erfolg oder Misserfolg der Plünderung inkl. geplünderte Items
 #### Verhandlungsassistent in den Gildengefechten
 (_Dieses Feature wurde aus dem FoE Helfer auf Drängen von InnoGames entfernt_)
 Der Verhandlungsassistent kann auch in den Gildengefechten verwendet werden
