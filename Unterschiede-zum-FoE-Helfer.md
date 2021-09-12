@@ -10,6 +10,7 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
 * Alarme setzen nach erfolgreicher Plünderung für den nächsten Besuch
 #### Verhandlungsassistent in den Gildengefechten
 (_Dieses Feature wurde aus dem FoE Helfer auf Drängen von InnoGames entfernt_)
+* Der Verhandlungsassistent kann auch in den Gildengefechten verwendet werden
 #### Gildengefechte
 * Alarme für Provinzen wieder löschen
 #### Alarme
