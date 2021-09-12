@@ -9,7 +9,7 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
 * Plünderbare Items (Sortierung nach Wichtigkeit)
 * Alarme setzen nach erfolgreicher Plünderung für den nächsten Besuch
 #### PvP Angriffe
-(Dieses Feature wurde aus dem FoE Helfer auf Drängen von InnoGames entfernt)
+(_Dieses Feature wurde aus dem FoE Helfer auf Drängen von InnoGames entfernt_)
 * Historie der Angriffe in der Nachbarschaft und in der PvP Arena
   * Art des Angriffs (Nachbarschaftsangriff oder PvP Arena)
   * Erfolg oder Misserfolg des Angriffs
