@@ -5,7 +5,7 @@
 	- Bei der Berechnung der Werte der Angriffsarmeen wird die Verdopplung durch das Hippodrom jetzt beachtet
 
 **FoE-Helfer**
-- Alle relevanten Änderungen und Bugfixes bis einschließlich FoE Helfer 2.5.9.1 migriert
+- Alle relevanten Änderungen und Bugfixes bis einschließlich FoE Helfer 2.5.9.2 migriert
 
 ### 1.11.1.0
 **Update**
