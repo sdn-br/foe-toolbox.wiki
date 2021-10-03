@@ -1,3 +1,17 @@
+### 1.12.2.0
+**Bugfix**
+- Plünderhilfe
+    - Nach erfolgreicher Plünderung wurde die Plünderhilfe nicht richtig aktualisiert
+    - Wurde ein Angriff vor dem Stellen eines Stadtschilds durchgeführt, dann werden die Ernten jetzt korrekt als plünderbar angezeigt
+- PvP Angriffe
+    - Doppelbonus bei Plünderung wird jetzt beachtet und angezeigt
+
+**Update**
+- GvG
+    - BA Kosten können jetzt in der Gildenliste eingesehen werden
+    - Sektordetails auch für Felsen- und Wassergebiete
+    - Visualisierung der Angriffsknöpfe (Autokampf + OK)
+
 ### 1.12.1.0
 **Bugfix**
 - Allgemein
