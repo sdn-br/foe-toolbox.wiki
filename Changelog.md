@@ -1,4 +1,10 @@
 ### 1.12.2.0
+**Update**
+- GvG
+    - BA Kosten können jetzt in der Gildenliste eingesehen werden
+    - Sektordetails auch für Felsen- und Wassergebiete
+    - Visualisierung der Angriffsknöpfe (Autokampf + OK)
+
 **Bugfix**
 - Plünderhilfe
     - Nach erfolgreicher Plünderung wurde die Plünderhilfe nicht richtig aktualisiert
@@ -6,20 +12,14 @@
 - PvP Angriffe
     - Doppelbonus bei Plünderung wird jetzt beachtet und angezeigt
 
-**Update**
-- GvG
-    - BA Kosten können jetzt in der Gildenliste eingesehen werden
-    - Sektordetails auch für Felsen- und Wassergebiete
-    - Visualisierung der Angriffsknöpfe (Autokampf + OK)
-
 ### 1.12.1.0
-**Bugfix**
-- Allgemein
-    - Senden und Empfangen von Daten von und an foe-helper.com funktioniert jetzt wieder
-
 **Update**
 - Eigenanteilsrechner
 	- Plätze ohne FP können jetzt per Einstellung mit 1FP beachtet werden oder nicht
+
+**Bugfix**
+- Allgemein
+    - Senden und Empfangen von Daten von und an foe-helper.com funktioniert jetzt wieder
 
 ### 1.12.0.0
 **Bugfix**
