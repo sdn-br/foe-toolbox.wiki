@@ -1,7 +1,7 @@
 ### 1.12.3.0
 **Update**
 - GvG
-    - Visualisierung der Angriffsknöpfe (BA + Bezahlen und Platzieren)
+    - Visualisierung der Angriffsknöpfe (BA + Bezahlen und Platzieren + Angreifen)
     - Bei aktiven Angriffsknöpfen wird der Klick auf "Angreifen" verhindert
     - Tastaturkürzel Strg+Alt+A um die Angriffsknöpfe an- und abzuschalten 
 - PvP Angriffe
