@@ -1,2 +1,2 @@
 ### 1. Aktuelle Version herunterladen
-Nutze diesen Link: [Aktuelle Version](https://github.com/sdn-br/foe-toolbox/releases/latest)
+Die aktuelle Version kann immer mit diesem Link gefunden werden: https://github.com/sdn-br/foe-toolbox/releases/latest
