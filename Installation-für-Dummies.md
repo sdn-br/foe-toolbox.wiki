@@ -9,4 +9,4 @@ Lade die ZIP-Datei (foe_toolbox-x-x-x-x.zip), im Bild grün markiert, herunter.
 ### 3. Download-Ordner öffnen
 Jetzt muss der Ordner geöffnet werden, in dem sich die heruntergeladene ZIP-Datei befindet. Am unteren Bildschirmrand befindet sich die Download-Leiste. Hier auf den kleinen, dreieckigen Pfeil neben dem Dateinamen klicken und "In Ordner anzeigen" klicken.
 
-[[images/installation/downloaded_file.png]][[images/installation/open_download_file_folder.png]]
+[[images/installation/downloaded_file.png]] [[images/installation/open_download_file_folder.png]]
