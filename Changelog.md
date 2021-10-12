@@ -1,3 +1,10 @@
+### 1.12.4.0
+**Update**
+- GvG
+    - Overlay für Angreifen Button kann via Tastaturkürzel (Strg+Alt+S) individuell abgeschaltet werden
+- Allgemein
+	- Spielerlinks zu foe.scoredb.io jetzt nur noch auf Link Icon und nicht mehr auf dem ganzen Namen
+
 ### 1.12.3.0
 **Update**
 - GvG
