@@ -1,3 +1,4 @@
+STATUS: DRAFT
 
 ### 1. Öffnen Downloadseite für die aktuelle Version
 Die aktuelle Version kann immer [hier](https://github.com/sdn-br/foe-toolbox/releases/latest) gefunden werden.
