@@ -1,4 +1,4 @@
-### 1.13.1.0
+### 1.13.2.0
 **Bugfix**
 - Gildengefechte
     - Funktioniert jetzt auch mit der neuen Karte
