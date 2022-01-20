@@ -2,7 +2,7 @@
 **Update**
 - GvG
     - Anpassung der Angriffsknöpfe auf das neueste Update
-    - Visualisierung des Schnittpunkgs von Auto-Kampf und OK
+    - Visualisierung des Schnittpunkts von Auto-Kampf und OK
     - Per Tastenkürzel Strg+Alt+D kann zwischen der alten Darstellung der Knöpfe Auto-Kampf/OK und dem Schnittpunkt umgeschaltet werden
 
 **FoE-Helfer**
