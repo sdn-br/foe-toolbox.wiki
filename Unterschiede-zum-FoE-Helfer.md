@@ -20,6 +20,8 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
 * Der Verhandlungsassistent kann auch in den Gildengefechten verwendet werden
 #### Gildengefechte
 * Alarme für Provinzen wieder löschen
+#### GvG
+* Optimische Hilfe für die Lokalisierung der relavanten Kampfbuttons
 #### Alarme
 * Alarme verschwinden unter Windows nicht nach einigen Sekunden im Info Center, wenn man die Option " (vorausgesetzt, die Benachrichtigungseinstellungen in Windows wurden nicht auf Nur Alarme oder Nur mit Priorität gestellt)
 #### Allgemein
