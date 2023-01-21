@@ -23,7 +23,7 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
 #### GvG
 * Optimische Hilfe für die Lokalisierung der relavanten Kampfbuttons
 #### Alarme
-* Alarme verschwinden unter Windows nicht nach einigen Sekunden im Info Center, wenn man die Option " (vorausgesetzt, die Benachrichtigungseinstellungen in Windows wurden nicht auf Nur Alarme oder Nur mit Priorität gestellt)
+* Alarme verschwinden unter Windows nicht nach einigen Sekunden im Info Center, wenn man die Option "Geöffnet bleben" auswählt (vorausgesetzt, die Benachrichtigungseinstellungen in Windows wurden nicht auf Nur Alarme oder Nur mit Priorität gestellt)
 #### Allgemein
 * Fenster können an einer Stelle fixiert werden, damit man sie nicht versehentlich verrutscht.
 
