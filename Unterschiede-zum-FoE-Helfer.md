@@ -20,6 +20,12 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
 * Der Verhandlungsassistent kann auch in den Gildengefechten verwendet werden
 #### Gildengefechte
 * Alarme für Provinzen wieder löschen
+#### Aktivität anderer Gilden
+(_Dieses Feature wurde aus dem FoE Helfer auf Drängen von InnoGames entfernt_)
+* Mehrere Klicks auf das Hauptquartier einer anderen Gilde auf der Gefechtskarte zeigen, welche Mitglieder zwischen den Klicks gekämpft haben
+#### Eigenanteilsrechner
+* Arche-Prozente können pro LG gespeichert werden, getrennt nach Kupfer- und Gold-Stufe
+* Plätze ohne FP-Belohnung lassen sich wahlweise mit 1 FP berechnen
 #### GvG
 * Optimische Hilfe für die Lokalisierung der relavanten Kampfbuttons
 #### Alarme
