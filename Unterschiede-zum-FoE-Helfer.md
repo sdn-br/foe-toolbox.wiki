@@ -26,8 +26,6 @@ Folgende zusätzliche Features stehen aktuelle zur Verfügung:
 #### Eigenanteilsrechner
 * Arche-Prozente können pro LG gespeichert werden, getrennt nach Kupfer- und Gold-Stufe
 * Plätze ohne FP-Belohnung lassen sich wahlweise mit 1 FP berechnen
-#### GvG
-* Optimische Hilfe für die Lokalisierung der relavanten Kampfbuttons
 #### Alarme
 * Alarme verschwinden unter Windows nicht nach einigen Sekunden im Info Center, wenn man die Option "Geöffnet bleben" auswählt (vorausgesetzt, die Benachrichtigungseinstellungen in Windows wurden nicht auf Nur Alarme oder Nur mit Priorität gestellt)
 #### Allgemein
