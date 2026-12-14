@@ -12,3 +12,6 @@ Nein, aktuell steht die Erweiterung nicht offiziell im Chrome Web Store zur Verf
 
 ### Ist die FoE Toolbox auch in mehreren Sprachen verfügbar?
 Nein, aktuell wird nur die Deutsche Übersetzung angeboten und gepflegt. Bisher gibt es keine Erweiterungspläne in diese Richtung.
+
+### Kann ich die FoE Toolbox und den FoE Helfer gleichzeitig nutzen?
+Nein. Beide Erweiterungen dürfen nicht gleichzeitig im selben Browser-Profil aktiv sein, sie stören sich gegenseitig. Ein typisches Zeichen dafür sind Fenster, in denen statt der Texte nur Bezeichner wie `Boxes.Calculator.Profit` stehen. Abhilfe: den FoE Helfer unter `chrome://extensions` deaktivieren und das Spiel neu laden. Wer beide nutzen möchte, legt dafür getrennte Browser-Profile an.
